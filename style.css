@@ -1,0 +1,77 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap");
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #78c1f3;
+}
+
+.container {
+  width: 80%;
+  max-width: 700px;
+  padding: 20px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+#record-btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+#record-btn.recording {
+  background-color: #dc3545;
+}
+
+#transcript {
+  margin: 20px 0;
+  padding: 15px;
+  min-height: 150px;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  overflow-y: auto;
+  font-size: 16px;
+  color: #333;
+}
+
+.controls button {
+  margin: 10px 5px;
+  padding: 8px 15px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  color: white;
+}
+
+#copy-btn {
+  background-color: #007bff;
+}
+
+#save-btn {
+  background-color: #6c757d;
+}
+
+#clear-btn {
+  background-color: #ffc107;
+}
